@@ -13,7 +13,7 @@ statistical mechanics.
 
 # Submitted articles
 - Cattani, L.; C., L.; Cipriani, A. "Avalanches of the Abelian sandpile on the hierarchical lattice". Submitted.
-	- [arxiv](https://arxiv.org/abs/2610.32687v1) - {% include cite.html id="chiarini2026"
+	- [arxiv](https://arxiv.org/abs/2610.32687v1) - {% include cite.html id="chiarini2026-b"
    bibtex='
 @misc{cattani2026avalanchesabeliansandpilehierarchical,
       title={Avalanches of the Abelian sandpile on the hierarchical lattice}, 
@@ -29,7 +29,7 @@ statistical mechanics.
 
 - Barros, E.; C., L.; Jara, M. _"Second-order fields for stochastic partial differential equations"_. 
 Submitted
-	- [arxiv](https://arxiv.org/abs/2609.09540v1) - {% include cite.html id="chiarini2026"
+	- [arxiv](https://arxiv.org/abs/2609.09540v1) - {% include cite.html id="chiarini2026-a"
    bibtex='
 @misc{barros2026secondorderfieldsstochasticpartial,
       title={Second-order fields for stochastic partial differential equations}, 
@@ -41,22 +41,6 @@ Submitted
       url={https://arxiv.org/abs/2609.09540}, 
 }
 ' %}
-
-- Ayuso Ventura, I. ; C., L. ;  Helmuth, T.;  Powell, E. _"Imry-Ma phenomenon for the hard-core model on Z2"_.
-Submitted
-	- [arxiv](https://arxiv.org/abs/2601.05798v1) - {% include cite.html id="chiarini2026"
-   bibtex='
-@misc{ventura2026imrymaphenomenonhardcoremodel,
-      title={Imry-Ma phenomenon for the hard-core model on $\mathbb{Z}^{2}$}, 
-      author={Irene Ayuso Ventura and Leandro Chiarini and Tyler Helmuth and Ellen Powell},
-      year=V{2026},
-      eprint={2601.05798},
-      archivePrefix={arXiv},
-      primaryClass={math.PR},
-      url={https://arxiv.org/abs/2601.05798}, 
-}
-' %}
-
 
 - C., L.; Powell, E. _"Sharp barrier estimates for Bessel bridges"_.
 Submitted
@@ -91,6 +75,29 @@ Submitted
 
 
 # Published articles
+
+- Ayuso Ventura, I. ; C., L. ;  Helmuth, T.;  Powell, E. _"Imry-Ma phenomenon for the hard-core model on Z2"_.
+Submitted
+	- [arxiv](https://arxiv.org/abs/2601.05798v1) - [journal](https://doi.org/10.1214/26-EJP1642) - {% include cite.html id="chiarini2026"
+   bibtex='
+@article{ventura2026imrymaphenomenonhardcoremodel,
+author = {Irene Ayuso Ventura and Leandro Chiarini and Tyler Helmuth and Ellen Powell},
+title = {{Imry-Ma phenomenon for the hard-core model on }},
+volume = {31},
+journal = {Electronic Journal of Probability},
+number = {none},
+publisher = {Institute of Mathematical Statistics and Bernoulli Society},
+pages = {1 -- 18},
+keywords = {Disordered systems, hard-core model, Phase transitions},
+year = {2026},
+doi = {10.1214/26-EJP1642},
+URL = {https://doi.org/10.1214/26-EJP1642}
+}
+' %}
+
+
+
+
 - C., L.; Jara, M.; Ruszel, W. _"Fractional Edgeworth expansions for one-dimensional heavy-tailed random variables and applications"_.
 Electronic Journal of Probability (2023)
 	- [arxiv](https://arxiv.org/abs/2101.01609) - [journal](https://projecteuclid.org/journals/electronic-journal-of-probability/volume-28/issue-none/Fractional-Edgeworth-expansions-for-one-dimensional-heavy-tailed-random-variables/10.1214/23-EJP996.full) - {% include cite.html id="chiarini2023a"
