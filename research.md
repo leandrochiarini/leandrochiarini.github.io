@@ -193,7 +193,7 @@ Luca Cattani,
 [M Jara](https://scholar.google.com/citations?user=cRw4qpkAAAAJ&hl=en),
 [T Helmuth](https://www.tylerhelmuth.net/),
 [C Landim](https://w3.impa.br/~landim/),
-[E Powell](https://sites.google.com/view/ellenpowell),
+[E Powell](https://ellengpowell.github.io/),
 [W M Ruszel](https://www.uu.nl/staff/WMRuszel),
 [A Stauffer](https://sites.google.com/site/alexandrestauffer/home).
 
